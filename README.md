@@ -59,6 +59,29 @@ An AI platform for forearm X-ray fracture analysis. A YOLOv8 detector (**0.89 pr
 - **Kepler X Private Limited, Pune**, Data Science & Backend Intern (Sep 2026 to now): a CRM dashboard for architecture firms (FastAPI, Neon PostgreSQL) and a multi-tenant RAG assistant with role-based retrieval, so each firm only sees its own data.
 - **Herbs Magic** (remote), Data Science Intern (Dec 2024 to May 2025): a 10-class CNN skin-condition classifier (84% validation accuracy) that cut manual screening time by 70%.
 
+## ❄️ THE BUILDS, IN SCENES
+
+Every repo has its own winter-pixel banner. Click one to open the project.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/Heat_Map"><img src="https://raw.githubusercontent.com/Rounaksondawale/Heat_Map/main/assets/banner.svg" alt="Urban Heat Hotspot Mapping" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/idea-2.0"><img src="https://raw.githubusercontent.com/Rounaksondawale/idea-2.0/master/assets/banner.svg" alt="FlowNet" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/FV"><img src="https://raw.githubusercontent.com/Rounaksondawale/FV/main/assets/banner.svg" alt="FractureVision" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/flytbase_task"><img src="https://raw.githubusercontent.com/Rounaksondawale/flytbase_task/main/assets/banner.svg" alt="Drone Security Analyst" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/OHRC_image_crater_and_boulder_detection"><img src="https://raw.githubusercontent.com/Rounaksondawale/OHRC_image_crater_and_boulder_detection/main/assets/banner.svg" alt="Lunar Scan: crater and boulder detection" width="100%"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/Emergency_response_system_on_highways"><img src="https://raw.githubusercontent.com/Rounaksondawale/Emergency_response_system_on_highways/main/assets/banner.svg" alt="Highway SOS" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/Rounaksondawale/Flute-Sound-Recognition-and-Teaching-Kit-Using-CRNN"><img src="https://raw.githubusercontent.com/Rounaksondawale/Flute-Sound-Recognition-and-Teaching-Kit-Using-CRNN/main/assets/banner.svg" alt="Flute CRNN" width="100%"></a></td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
 ## ❄️ MORE BUILDS
 
 [Drone Security Analyst](https://github.com/Rounaksondawale/flytbase_task) ([live demo](https://flytbasetask-ten.vercel.app)) · [Emergency Response on Highways](https://github.com/Rounaksondawale/Emergency_response_system_on_highways) · [OHRC Crater & Boulder Detection](https://github.com/Rounaksondawale/OHRC_image_crater_and_boulder_detection) · [Flute Sound Recognition](https://github.com/Rounaksondawale/Flute-Sound-Recognition-and-Teaching-Kit-Using-CRNN)

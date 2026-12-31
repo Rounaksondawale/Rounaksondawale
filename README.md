@@ -11,6 +11,8 @@ Now: Data Science & Backend Intern at Kepler X Private Limited, Pune
 
 ## Featured projects
 
+<img src="./assets/strip-heat.svg" alt="Project 01: Satellite imaging" width="100%">
+
 <a href="https://urban-heat-india.vercel.app"><img src="./assets/card-heat.svg" alt="Heat_Map: urban heat hotspots in 50 Indian cities. Hotspot AUC 0.93, R² up from 0.54 to 0.74, on 10 held-out cities." width="100%"></a>
 
 ### Urban Heat Hotspot Mapping
@@ -19,9 +21,11 @@ Which blocks of a city are hottest, and what would cool them? I trained a U-Net 
 
 `PyTorch` `U-Net` `Landsat` `Streamlit` `Docker`
 
-**[▶ Live demo](https://urban-heat-india.vercel.app)** · **[Code](https://github.com/Rounaksondawale/Heat_Map)**
+<a href="https://urban-heat-india.vercel.app"><img src="./assets/btn-demo-heat.svg" height="38" alt="Live demo"></a> <a href="https://github.com/Rounaksondawale/Heat_Map"><img src="./assets/btn-code.svg" height="38" alt="Code"></a>
 
 <br>
+
+<img src="./assets/strip-andaaz.svg" alt="Project 02: Voice and video AI" width="100%">
 
 <a href="https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/"><img align="left" width="390" src="./assets/card-andaaz.svg" alt="Andaaz Se: speech from a cooking video turned into a recipe"></a>
 
@@ -31,13 +35,15 @@ Cooks say "thoda sa" and never the amount. Andaaz Se listens to a Hindi-English 
 
 `AWS Lambda` `S3` `Transcribe` `Polly` `Gemini` `Strands Agents`
 
-**[▶ Live demo](https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/)** · **[YouTube](https://youtu.be/eHZDue490gc)** · **[Code](https://github.com/Rounaksondawale/Amazon_winter_hack)**
+<a href="https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/"><img src="./assets/btn-demo-andaaz.svg" height="38" alt="Live demo"></a> <a href="https://youtu.be/eHZDue490gc"><img src="./assets/btn-youtube.svg" height="38" alt="YouTube"></a> <a href="https://github.com/Rounaksondawale/Amazon_winter_hack"><img src="./assets/btn-code.svg" height="38" alt="Code"></a>
 
 <br clear="all">
 
 https://github.com/user-attachments/assets/cd293c91-ef0b-4d26-ac92-4f03161ea155
 
 <br>
+
+<img src="./assets/strip-fracture.svg" alt="Project 03: Medical imaging" width="100%">
 
 <a href="https://fv-jet.vercel.app"><img align="left" width="390" src="./assets/card-fracture.svg" alt="FractureVision: a detected fracture on a forearm X-ray"></a>
 
@@ -49,9 +55,13 @@ YOLOv8 reaches 0.89 precision and 0.86 mAP@50. **Winner, VOIC Hackathon 2025.**
 
 `YOLOv8` `Open3D` `FAISS` `Llama 3.3 70B` `Next.js`
 
-**[▶ Live demo](https://fv-jet.vercel.app)** · **[Code](https://github.com/Rounaksondawale/FV)** (mock sign-in: any email and key)
+<a href="https://fv-jet.vercel.app"><img src="./assets/btn-demo-fracture.svg" height="38" alt="Live demo"></a> <a href="https://github.com/Rounaksondawale/FV"><img src="./assets/btn-code.svg" height="38" alt="Code"></a>
 
-<br clear="all">
+<sub>Mock sign-in: any email and key</sub>
+
+<br clear="all"><br>
+
+<img src="./assets/strip-drone.svg" alt="Project 04: Drone video AI" width="100%">
 
 <a href="https://flytbasetask-ten.vercel.app"><img align="left" width="390" src="./assets/card-drone.svg" alt="Drone Security Analyst: a drone tracking a vehicle and a person"></a>
 
@@ -61,9 +71,11 @@ Turns drone video into tracked objects, zone alerts and plain-English answers. A
 
 `YOLO11` `SAHI` `CLIP` `LangChain` `Flask`
 
-**[▶ Live demo](https://flytbasetask-ten.vercel.app)** · **[Code](https://github.com/Rounaksondawale/flytbase_task)**
+<a href="https://flytbasetask-ten.vercel.app"><img src="./assets/btn-demo-drone.svg" height="38" alt="Live demo"></a> <a href="https://github.com/Rounaksondawale/flytbase_task"><img src="./assets/btn-code.svg" height="38" alt="Code"></a>
 
-<br clear="all">
+<br clear="all"><br>
+
+<img src="./assets/strip-flownet.svg" alt="Project 05: Fraud detection" width="100%">
 
 <a href="https://github.com/Rounaksondawale/idea-2.0"><img align="left" width="390" src="./assets/card-flownet.svg" alt="FlowNet: a circular money flow highlighted on a graph"></a>
 
@@ -75,11 +87,13 @@ Layering model: 0.98 AUC-ROC on a 75-sample test set
 
 `Neo4j` `TGN` `BiLSTM` `FastAPI` `React`
 
-**[Code](https://github.com/Rounaksondawale/idea-2.0)**
+<a href="https://github.com/Rounaksondawale/idea-2.0"><img src="./assets/btn-code.svg" height="38" alt="Code"></a>
 
 <br clear="all">
 
-**More:** Satellite frame interpolation, team project ([demo](https://isro-hackathon-lilac.vercel.app), [code](https://github.com/sanskaraut/ISRO-Hackathon)) · [Lunar crater detection](https://github.com/Rounaksondawale/OHRC_image_crater_and_boulder_detection) · [Highway accident response](https://github.com/Rounaksondawale/Emergency_response_system_on_highways) · [Flute note recognition](https://github.com/Rounaksondawale/Flute-Sound-Recognition-and-Teaching-Kit-Using-CRNN)
+### More projects
+
+Satellite frame interpolation, team project ([demo](https://isro-hackathon-lilac.vercel.app), [code](https://github.com/sanskaraut/ISRO-Hackathon)) · [Lunar crater detection](https://github.com/Rounaksondawale/OHRC_image_crater_and_boulder_detection) · [Highway accident response](https://github.com/Rounaksondawale/Emergency_response_system_on_highways) · [Flute note recognition](https://github.com/Rounaksondawale/Flute-Sound-Recognition-and-Teaching-Kit-Using-CRNN)
 
 ## Building now
 

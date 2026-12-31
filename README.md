@@ -23,7 +23,7 @@ Which blocks of a city are hottest, and what would cool them? I trained a U-Net 
 
 <br>
 
-<a href="https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/"><img width="410" src="./assets/card-andaaz.svg" alt="Andaaz Se: speech from a cooking video turned into a recipe"></a> <a href="https://youtu.be/eHZDue490gc"><img width="410" src="./assets/card-video.svg" alt="Watch the Andaaz Se video on YouTube, 3 minutes"></a>
+<a href="https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/"><img align="left" width="390" src="./assets/card-andaaz.svg" alt="Andaaz Se: speech from a cooking video turned into a recipe"></a>
 
 ### Andaaz Se
 
@@ -31,7 +31,11 @@ Cooks say "thoda sa" and never the amount. Andaaz Se listens to a Hindi-English 
 
 `AWS Lambda` `S3` `Transcribe` `Polly` `Gemini` `Strands Agents`
 
-**[▶ Live demo](https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/)** · **[Watch the video](https://youtu.be/eHZDue490gc)** · **[Code](https://github.com/Rounaksondawale/Amazon_winter_hack/tree/main)**
+**[▶ Live demo](https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/)** · **[YouTube](https://youtu.be/eHZDue490gc)** · **[Code](https://github.com/Rounaksondawale/Amazon_winter_hack)**
+
+<br clear="all">
+
+https://github.com/user-attachments/assets/cd293c91-ef0b-4d26-ac92-4f03161ea155
 
 <br>
 

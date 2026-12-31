@@ -7,7 +7,7 @@ Now: Data Science & Backend Intern at Kepler X Private Limited, Pune
 
 **[LinkedIn](https://linkedin.com/in/rounaksondawale)** · **[rounaksondawale@gmail.com](mailto:rounaksondawale@gmail.com)**
 
-**Winner, VOIC Hackathon 2025** (₹2 Lakh) · **4 live demos** · **2 publications**
+**Winner, VOIC Hackathon 2025** (₹2 Lakh) · **5 live demos** · **2 publications**
 
 ## Featured projects
 
@@ -20,6 +20,18 @@ Which blocks of a city are hottest, and what would cool them? I trained a U-Net 
 `PyTorch` `U-Net` `Landsat` `Streamlit` `Docker`
 
 **[▶ Live demo](https://urban-heat-india.vercel.app)** · **[Code](https://github.com/Rounaksondawale/Heat_Map)**
+
+<br>
+
+<a href="https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/"><img width="410" src="./assets/card-andaaz.svg" alt="Andaaz Se: speech from a cooking video turned into a recipe"></a> <a href="https://youtu.be/eHZDue490gc"><img width="410" src="./assets/card-video.svg" alt="Watch the Andaaz Se video on YouTube, 3 minutes"></a>
+
+### Andaaz Se
+
+Cooks say "thoda sa" and never the amount. Andaaz Se listens to a Hindi-English cooking video, watches only the moments where the words are not enough, and writes a full recipe with Hinglish audio. Five AWS Lambdas run it end to end. Team of 2, built for the Amazon Winter Hack.
+
+`AWS Lambda` `S3` `Transcribe` `Polly` `Gemini` `Strands Agents`
+
+**[▶ Live demo](https://nzwuqqio4ix6tgpxe25qnppxpe0wuiwd.lambda-url.us-east-1.on.aws/)** · **[Watch the video](https://youtu.be/eHZDue490gc)** · **[Code](https://github.com/Rounaksondawale/Amazon_winter_hack/tree/main)**
 
 <br>
 
@@ -63,18 +75,6 @@ Layering model: 0.98 AUC-ROC on a 75-sample test set
 
 <br clear="all">
 
-<a href="https://github.com/Rounaksondawale/Amazon_winter_hack"><img align="left" width="390" src="./assets/card-recipe.svg" alt="Recipe Lens: speech from a cooking video turned into a recipe"></a>
-
-### Recipe Lens
-
-Turns Hindi-English cooking videos into recipes a beginner can follow. It checks the video only at moments where the words are not enough. In progress, built for the Amazon Winter Hack.
-
-`AWS Lambda` `S3` `Transcribe` `Gemini` `Strands Agents`
-
-**[Code](https://github.com/Rounaksondawale/Amazon_winter_hack)**
-
-<br clear="all">
-
 **More:** Satellite frame interpolation, team project ([demo](https://isro-hackathon-lilac.vercel.app), [code](https://github.com/sanskaraut/ISRO-Hackathon)) · [Lunar crater detection](https://github.com/Rounaksondawale/OHRC_image_crater_and_boulder_detection) · [Highway accident response](https://github.com/Rounaksondawale/Emergency_response_system_on_highways) · [Flute note recognition](https://github.com/Rounaksondawale/Flute-Sound-Recognition-and-Teaching-Kit-Using-CRNN)
 
 ## Building now
@@ -103,4 +103,4 @@ Built a skin-condition classifier (10 classes, 84% validation accuracy) that cut
 **LLM apps:** RAG, FAISS, LangChain, Llama, Gemini<br>
 **Backend and data:** Python, SQL, FastAPI, Flask, PostgreSQL, Neo4j<br>
 **Frontend:** TypeScript, React, Next.js<br>
-**Cloud and tools:** AWS (Lambda, S3, Transcribe), Azure ML, Docker, GitHub Actions
+**Cloud and tools:** AWS (Lambda, S3, Transcribe, Polly), Azure ML, Docker, GitHub Actions

@@ -2,7 +2,7 @@
 
 **AI/ML student in Pune, open to internships and AI/ML roles.** I build computer vision and LLM apps and ship them as live demos.
 
-B.Tech CSE (AI & ML), VIT Pune · graduating June 2027 · CGPA 8.09<br>
+B.Tech CSE (AI & ML), VIT Pune · graduating June 2027 · CGPA 8.28<br>
 Now: Data Science & Backend Intern at Kepler X Private Limited, Pune
 
 **[LinkedIn](https://linkedin.com/in/rounaksondawale)** · **[rounaksondawale@gmail.com](mailto:rounaksondawale@gmail.com)**
